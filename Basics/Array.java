@@ -1,5 +1,8 @@
 class Array {
     static void traverseArray(int[] scores) {
+        if (scores.length == 0) {
+            throw new ArrayIndexOutOfBoundsException();
+        } 
         System.out.println("The scores are");
         for (int i = 0; i < scores.length; i++) {
             System.out.println(scores[i]);
@@ -7,6 +10,9 @@ class Array {
     }
 
     static void traverseArrayRead(int[] scores) {
+        if (scores.length == 0) {
+            throw new ArrayIndexOutOfBoundsException();
+        }
         System.out.println("Read only traversal");
         for (int num: scores) {
             System.out.println(num);
