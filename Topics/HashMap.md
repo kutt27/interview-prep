@@ -42,7 +42,6 @@ public class HashMapDemo {
 }
 
 ```
-```
 
 **Common Methods & Time Complexity**
 
@@ -58,7 +57,7 @@ public class HashMapDemo {
 | **Compute** | `computeIfAbsent(k, fn)` | $O(1)$ | $O(\log n)$ | Useful for building frequency maps or adjacency lists |
 
 
-### Key Rules to Remember
+**Rules to Remember**
 
 * **`equals()` and `hashCode()` contract:** If you use a custom object as a key, you must override both methods. Two equal objects must produce the same hash code, and keys should be **immutable** (like `String` or `Integer`)—mutating a key after insertion breaks its bucket location.
 * **`null` support:** `HashMap` allows **one `null` key** (stored at bucket `0`) and **multiple `null` values**.
